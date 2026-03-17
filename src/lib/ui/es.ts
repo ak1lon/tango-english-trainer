@@ -1,0 +1,22 @@
+export const es = {
+  appName: '1,2,3 Method Trainer',
+  loginTitle: 'Iniciar sesion',
+  chooseUser: 'Elegir usuario',
+  signIn: 'Entrar',
+  signOut: 'Cerrar sesion',
+  dashboardTitle: 'Panel',
+  quizTitle: 'Practica de quiz',
+  writingTitle: 'Practica de escritura',
+  historyTitle: 'Historial',
+  start: 'Comenzar',
+  submit: 'Enviar',
+  next: 'Siguiente',
+  back: 'Atras',
+  loading: 'Cargando...',
+  errorGeneric: 'Ocurrio un error. Intenta de nuevo.',
+  lockedTitle: 'Contenido bloqueado',
+  lockedMessage: 'Esta seccion requiere acceso de pago (prototipo).',
+  goToPricing: 'Ir a precios',
+  pricingTitle: 'Precios',
+  pricingPrototypeMessage: 'Paywall de prototipo: flujo de pago no conectado.'
+} as const;
